@@ -1,5 +1,5 @@
 import Title from "./Title"
-import img from '../assets/img.jpg'
+import img from '../assets/image1.jpeg'
 import { CalendarSync, LetterText, Paintbrush} from "lucide-react"
 
 
@@ -12,16 +12,16 @@ const aboutSections = [
     },
      {
         id:2,
-        title: "Developpeur Frontend",
-        description: "Je suis un developpuer frontend avec une bonne experience",
+        title: "Developpeur Backend",
+        description: "Je maîtrise les bases du développement backend pour créer des APIs robustes",
         icon: <CalendarSync className="text-accent scale-150" />
     },
-     {
-        id:3,
-        title: "Developpeur Frontend",
-        description: "Je suis un developpuer frontend avec une bonne experience",
-        icon: <Paintbrush className="text-accent scale-150" />
-    },
+    //  {
+    //     id:3,
+    //     title: "Developpeur Frontend",
+    //     description: "Je suis un developpuer frontend avec une bonne experience",
+    //     icon: <Paintbrush className="text-accent scale-150" />
+    // },
 ]
 function About() {
   return (

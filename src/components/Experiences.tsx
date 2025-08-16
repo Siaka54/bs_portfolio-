@@ -1,14 +1,17 @@
 import Title from "./Title"
 
-import imgHTML from "../assets/techno/html.png"
-import imgCSS from "../assets/techno/css.png"
 import imgJS from "../assets/techno/js.png"
 import imgREACT from "../assets/techno/react.png"
-import imgNODE from "../assets/techno/node-js.png"
+import imgMongo from "../assets/techno/MongoDB.png"
+import imgPosgress from "../assets/techno/PostgreSql.png"
+import imgDjango from "../assets/techno/django.png"
+import imgDRF from "../assets/techno/DFR.jpeg"
+import imgAngular from "../assets/techno/Angular.png"
 import imgTAILWIND from "../assets/techno/tailwind.png"
 import imgTYPE from "../assets/techno/typescript.svg"
-import imgNEXT from "../assets/techno/next-js.webp"
-import imgPRISMA from "../assets/techno/prisma.webp"
+import imgDocker from "../assets/techno/docker.png"
+import imgArgocd from "../assets/techno/Argo.png"
+import imgInsomnia from "../assets/techno/insomina.png"
 
 import google from "../assets/companies/google.png"
 import meta from "../assets/companies/meta.webp"
@@ -16,24 +19,28 @@ import amazon from "../assets/companies/amazon.png"
 
 
 const skills = [
-    {id: 1 , name: "HTML", image: imgHTML},
-    {id: 2 , name: "CSS", image: imgCSS},
+    {id: 1 , name: "Django", image: imgDjango},
+    {id: 2 , name: "MongoDB", image: imgMongo},
     {id: 3 , name: "JavaScript", image: imgJS},
     {id: 4 , name: "React", image: imgREACT},
-    {id: 5 , name: "Node.js", image: imgNODE},
+    {id: 5 , name: "PostgreSql", image: imgPosgress},
     {id: 6 , name: "Tailwind CSS", image: imgTAILWIND},
     {id: 7 , name: "TypeScript", image: imgTYPE},
-    {id: 8 , name: "Next.js", image: imgNEXT},
-    {id: 9 , name: "Pisma", image: imgPRISMA},
+    {id: 8 , name: "ArgoCD", image: imgArgocd},
+    {id: 9 , name: "DRF", image: imgDRF},
+    {id: 10 , name: "Angular", image: imgAngular},
+    {id: 11 , name: "Docker", image: imgDocker},
+    {id: 12 , name: "Insomnia", image: imgInsomnia},
+    
 
 ]
 
 const experience = [
     {
         id: 1,
-        role: "Software Engineer",
-        compagny: "Google",
-        period: "Sep 2022 - Présent",
+        role: "Developpeur FullStack",
+        compagny: "Atos Digital Academy",
+        period: "Feb 2025 - Jun 2025",
         description: [
             "Developpement de nouvelles fonctionnalités pour Google Map",
             "Optimisation des performances de l'application",

@@ -1,5 +1,5 @@
 import { Mail } from "lucide-react"
-import img from '../assets/img.jpg'
+import img from '../assets/image1.jpeg'
 
 function Home() {
   return (
@@ -13,10 +13,13 @@ function Home() {
         </h1>
 
         <p className="my-4 text-md text-center md:text-left">
-            Je suis  un développeur fullstack
+            Développeur Full Stack et fervent passionné de la tech,<br/>
+            je suis constamment en quête d'excellence.<br/>
+              Mon approche combine innovation technique et expérience utilisateur optimale, 
+            <br/>transformant les défis techniques en succès digitaux concrets
             <br />
-            avec 3 ans d'expérience, utilisant 
-            Angular,React <br /> et Django.
+            Mon secret ? Un mélange puissant <br/>d'apprentissage continu et de pratique intensive .
+            <br/> Je suis résolument ouvert aux nouveaux défis qui se présentent !.<br/>
             Contactez-moi si vous avec besoin 
             de mes services
         </p>
