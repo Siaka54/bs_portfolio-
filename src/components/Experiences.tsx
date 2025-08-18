@@ -13,9 +13,9 @@ import imgDocker from "../assets/techno/docker.png"
 import imgArgocd from "../assets/techno/Argo.png"
 import imgInsomnia from "../assets/techno/insomina.png"
 
-import google from "../assets/companies/google.png"
-import meta from "../assets/companies/meta.webp"
-import amazon from "../assets/companies/amazon.png"
+import Ada from "../assets/companies/ADA.png"
+import Uiya from "../assets/companies/uiya.png"
+import Abidjannaise from "../assets/companies/Abidjannaise.jpeg"
 
 
 const skills = [
@@ -38,36 +38,42 @@ const skills = [
 const experience = [
     {
         id: 1,
-        role: "Developpeur FullStack",
+        role: "Développeur Full Stack",
         compagny: "Atos Digital Academy",
-        period: "Feb 2025 - Jun 2025",
+        period: "Février 2025 - Juin 2025",
         description: [
-            "Developpement de nouvelles fonctionnalités pour Google Map",
-            "Optimisation des performances de l'application",
+            "Conception et réalisation d'une plateforme web d'aide à l'orientation des bacheliers à travers l'IA",
+            "Développement des API REST avec Django Rest Framework",
+            "Mise en place de l'image Docker de la base de données et du backend pour un déploiement sur ArgoCD",
+            "Coordination des tâches pour le backend et le frontend",
+            "Code review, résolution des conflits et validation des merges sur GITLAB"
         ],
-        iamge: google,
+        iamge: Ada,
     },
     {
         id: 2,
-        role: "Software Engineer",
-        compagny: "Google",
-        period: "Sep 2022 - Présent",
+        role: "Développeur Full Stack",
+        compagny: "Université International de Yamoussoukro (UIYA)",
+        period: "Oct 2022 - Sept 2023",
         description: [
-            "Developpement de nouvelles fonctionnalités pour Google Map",
-            "Optimisation des performances de l'application",
+            "Analyse des besoins des utilisateurs et rédaction des spécifications techniques",
+            "Conception et développement d'une application pour le suivi du parc informatique",
+            "Intégration de la base de données pour le stockage et la gestion des informations et des équipements.",
         ],
-        iamge: meta,
+        iamge: Uiya,
     },
     {
         id: 3,
-        role: "Software Engineer",
-        compagny: "Google",
-        period: "Sep 2022 - Présent",
+        role: "Développeur Fullstack",
+        compagny: "Abidjannaise de l'assurance",
+        period: "Sep 2024 - Décembre 2024",
         description: [
-            "Developpement de nouvelles fonctionnalités pour Google Map",
-            "Optimisation des performances de l'application",
+            "Refonte du frontend de l'application web",
+            "Développement d'un module \"courrier\" pour l'envoi automatique de fichiers PDF lorsque les polices d'assurance arrivaient à échéance",
+            "Intégration de bases de données et de l'architecture backend pour soutenir les nouvelles fonctionnalités",
+            "Collaboration avec l'équipe pour assurer le bon fonctionnement de l'application et l'optimisation des performances"
         ],
-        iamge: amazon,
+        iamge: Abidjannaise,
     },
 ]
 
