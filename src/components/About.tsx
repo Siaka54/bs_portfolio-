@@ -7,7 +7,9 @@ const aboutSections = [
     {
         id:1,
         title: "Développeur Frontend",
-        description: `Je suis un développeur frontend avec une bonne expérience, capable de créer des interfaces utilisateur dynamiques et réactives. Mon approche se concentre sur l'intégration des bases de données pour le stockage et la gestion des informations, et je développe des composants réutilisables et modulaires pour diverses fonctionnalités. J'utilise des frameworks tels qu'Angular et React`,
+        description: `Je suis un développeur frontend avec une bonne expérience, capable de créer des interfaces utilisateur dynamiques et réactives. Mon approche se concentre sur
+         l'intégration des bases de données pour le stockage et la gestion des informations, je développe des composants 
+        réutilisables , modulaires pour diverses fonctionnalités. J'utilise des frameworks tels qu'Angular et React`,
         icon: <LetterText className="text-accent scale-150" />
     },
      {

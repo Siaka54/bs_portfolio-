@@ -20,7 +20,7 @@ function Home() {
             <br />
             Mon secret ? Un mélange puissant <br/>d'apprentissage continu et de pratique intensive .
             <br/> Je suis résolument ouvert aux nouveaux défis qui se présentent !.<br/>
-            Contactez-moi si vous avec besoin 
+            Contactez-moi si vous avez besoin 
             de mes services
         </p>
         <a href="#" className="btn btn-accent md:w-fit">
